@@ -1,1 +1,0 @@
-# Backend Infrastructure Architecture Overview
