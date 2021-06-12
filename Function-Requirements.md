@@ -1,5 +1,5 @@
 
-## US 1: Account creation
+## US 1: Registration
 
 <details>
   <summary>Details</summary>
