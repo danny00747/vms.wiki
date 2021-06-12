@@ -137,7 +137,7 @@ The form must consist of the following:
 
 ---
 
-##### Technical Task : Backend API
+##### Technical Task : Backend API - JAVA Spring
 
 -   **api/v1/register** : POST query. with the following `JSON` body 
     avec les champs suivant :
@@ -191,8 +191,44 @@ The form must consist of the following:
         </h3>
 
 
+##### Technical Task : Database (PostgreSQL)
 
+-   Set up a postgres database for this application
 
+-   Create `users` table containing the following columns : 
 
+    1.  `id` : [uuidv4](https://www.postgresql.org/docs/9.4/uuid-ossp.html "uuidv4"), auto generated, primary key
+
+    2.  `username` : varchar(32) unique
+
+    3.  `email` : varchar(255)
+
+    4.  `phone_number` : varchar(15)
+    
+    5.  `password` : varchar(15) hashed by [bcrypt](https://www.npmjs.com/package/bcrypt "bcrypt")
+
+    6.  `activated` : boolean default false 
+
+-   Create `town` table containing the following columns : 
+
+    1.  `postcode` : integer, primary key
+
+    2.  `name` : varchar(128) unique
+
+-   Create `address` table containing the following columns : 
+
+    1.  `id` : [uuidv4](https://www.postgresql.org/docs/9.4/uuid-ossp.html "uuidv4"), auto generated, primary key
+
+    2.  `road` : varchar(50) 
+
+    3.  `post_box` : integer
+
+    4.  `phone_number` : integer
+    
+    5.  `house_number` : integer
+
+    6.  `user_id` : a foreign key pointing the `users` table
+    
+    7.  `postcode` : a foreign key pointing the `town` table
 
 </details>
