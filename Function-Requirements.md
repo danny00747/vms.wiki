@@ -24,12 +24,158 @@ No prerequisite for this user story apart from technology stack to be used.
 -   When the submit button is clicked, two inputs should be displayed. One to contain the key that was sent by email and 
     the second code that was sent to the user'phone number. 
 
-##### Technical Task : formulaire d’inscription  
+##### Technical Task : registration form
 
 <h3 align="center">
     <a>
     <img src="https://user-images.githubusercontent.com/35780000/121757233-2fb7d900-cb1d-11eb-9f84-86cbc561ecca.png" width="670" height="400" alt="">
     </a>
 </h3>
+
+The form must consist of the following:
+
+1.  username text field : 
+
+    -   The label should be *username*
+
+    -   The text field is limited to 32 characters max & 4 characters min.
+    
+    -   This a required field.
+
+2.  email field : 
+
+    -   The label should be *email*
+
+    -   The text field is limited to 128 characters max & 4 characters min.
+
+    -   Check the validity of the e-mail: presence of an "@" in the e-mail and of a "." after the "@".
+
+    -   Just after the text field must be either an image of a red cross (e-mail is not valid) or a green V (e-mail is valid).
+
+        *   e-mail is not valid
+            <h3 align="left">
+              <a>
+              <img src="https://user-images.githubusercontent.com/35780000/121757987-e026dc80-cb1f-11eb-93e4-968dea127baf.png" width="490" height="95" alt="">
+              </a>
+            </h3>
+                
+        *   e-mail is valid
+            <h3 align="left">
+              <a>
+              <img src="https://user-images.githubusercontent.com/35780000/121758023-ffbe0500-cb1f-11eb-8d4b-2a4e60ab358a.png" width="490" height="85" alt="">
+              </a>
+            </h3>
+    
+    -   This a required field.
+
+3.  password text field : 
+
+    -   The label should be *password*
+
+    -   The text field is limited to 255 characters max & 4 characters min.
+    
+    -   This a required field.
+
+4.  phone number field : 
+
+    -   The label should be *phone number*
+
+    -   The text field is limited to 12 numbers max & 10 numbers min.
+    
+    -   This a required field.
+
+5.  road text field : 
+
+    -   The label should be *road*
+
+    -   The text field is limited to 128 characters max.
+    
+    -   This a required field.
+
+6.  house number field : 
+
+    -   The label should be *house number*
+    
+    -   This a required field.
+
+7.  post code field : 
+
+    -   The label should be *post code*
+    
+    -   This a required field.
+
+8.  town name : 
+
+    -   The label should be *town name*
+
+    -   The text field is limited to 128 characters max.
+    
+    -   This a required field.
+
+9.  Register button is only active:
+
+
+    -  If all required fields are filled in and valid. Upon a successful registration a message should be displayed.
+        
+       <h3 align="left">
+        <a>
+         <img src="https://user-images.githubusercontent.com/35780000/121759226-f4b9a380-cb24-11eb-9afd-ae51c8817b61.gif" width="670" height="400" 
+         alt="">
+       </a>
+      </h3>
+
+10. Register button is only inactive:
+
+
+    -  If one required field is not filled in or invalid.
+       <h3 align="left">
+        <a>
+         <img src="https://user-images.githubusercontent.com/35780000/121759416-db652700-cb25-11eb-946b-e88ec98caec9.png" width="670" height="400" 
+         alt="">
+       </a>
+      </h3>
+
+---
+
+##### Technical Task : Backend API
+
+-   **api/v1/register** : POST query. with the following `JSON` body 
+    avec les champs suivant :
+    
+    ```json
+    {
+        "username": "john123",
+        "email":"john123@gmail.com",
+        "password":"dsbQwxAez&é§/ms",
+        "phoneNumber": "+32481713520",
+        "addressDTO": {
+            "road": "rue de la fosse",
+            "postBox": 3,
+            "houseNumber": 17,
+            "townDTO": {
+                 "postcode": "21",
+                 "name": "Mont saint guibert"
+            }
+        }
+    }
+    ```
+    
+    *   If all goes well, the server sends an HTTP 201 code with the following response body :  
+        
+        <h3 align="left">
+          <a>
+            <img src="https://user-images.githubusercontent.com/35780000/121760422-f25a4800-cb2a-11eb-86c5-f2a4027d6cef.png" width="670" height="400" 
+             alt="">
+          </a>
+        </h3>
+
+    
+
+
+
+
+
+
+
 
 </details>
