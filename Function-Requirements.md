@@ -1,4 +1,4 @@
-# Function Requirements of this application
+
 
 <details>
   <summary>US 1: Account creation</summary>
@@ -230,5 +230,33 @@ The form must consist of the following:
     6.  `user_id` : a foreign key pointing the `users` table
     
     7.  `postcode` : a foreign key pointing the `town` table
+
+
+----
+
+### Expected behavior
+
+The user will fill in all the required fields of the registration form and the 
+"Register" button will be activated so that he can create an account.
+
+If one or more fields in the form are incorrect, an error message is displayed on the field containing the error. 
+
+If the chosen username or email is already present in our database, an error message is displayed. 
+
+A user should be able to verify thier email through a secret key.
+
+A user should be able to verify thier phone number through a verification code sent to thier phone.
+
+A user should be redirected to the login page upon a successful registration. 
+
+None active users should not able to log in to thier account 
+
+---
+
+### User story validation
+
+- As a visitor to the site, I would like to create an account in order to access provided services
+ 
+---
 
 </details>
