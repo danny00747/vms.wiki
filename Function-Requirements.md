@@ -423,7 +423,7 @@ None active users should not able to log in to thier account
 
 > As an admin I would like export all or some users reservation info in a pdf file so that i can easily print it for instance and stored it somewhere safe or send it to accountants. 
 
-## US 31: Export all or selected users reservation in a Excel file 
+## US 31: Export all or selected users reservation in an Excel file 
 
 > As an admin I would like export all or some users reservation info in an Excel file so that i can easily make some data manipulation such as calculating the total income for the month of july. 
 ---
