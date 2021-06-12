@@ -406,10 +406,49 @@ None active users should not able to log in to thier account
 
 ## US 27: Filtered user search based on thier username
 
-> As an admin I would like have access to search a users by thier username so that i can look easily find them in case there is a problem.  
+> As an admin I would like have access to search a users by thier username so that i can easily find them in case there is a problem.  
 ---
 
 ## US 28: Filtered user search based on thier active status
 
-> As an admin I would like have access to search a users by thier username so that i can look easily find them in case there is a problem.  
+> As an admin I would like have access to search a users by thier active status so that i can easily find all inactive users at once for instance. 
+---
+
+## US 29: Bulk delete users 
+
+> As an admin I would like have access to bulk delete users so that i can easily delete all inactive users for instance. 
+---
+
+## US 30: Export all or selected users reservation in a PDF file 
+
+> As an admin I would like export all or some users reservation info in a pdf file so that i can easily print it for instance and stored it somewhere safe or send it to accountants. 
+
+## US 31: Export all or selected users reservation in a Excel file 
+
+> As an admin I would like export all or some users reservation info in an Excel file so that i can easily make some data manipulation such as calculating the total income for the month of july. 
+---
+
+## US 32: List all cars 
+
+> As an admin I would like to have access to view all cars found in the database  so that i can easily manage them. 
+---
+
+## US 33: Edit a car information
+
+> As an admin I would like to have access to edit a specific car information so that users have up date information regarding every car in the system. 
+---
+
+## US 34: Sorted list of all cars by price 
+
+> As an admin I would like to sort all cars found in the database by price so that i can easily manage them. 
+---
+
+## US 35: Filtered list of all cars by thier pricing class 
+
+> As an admin I would like to filter all cars based on thier pricing class so that i can easily manage a specific class at a time. 
+---
+
+## US 36: PickList of all damaged cars 
+
+> As an admin I would like to drag and drop some cars or a specific to a bucket of damaged cars so that i can easily manage cars that are up for repair. 
 ---
