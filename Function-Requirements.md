@@ -450,5 +450,15 @@ None active users should not able to log in to thier account
 
 ## US 36: PickList of all damaged cars 
 
-> As an admin I would like to drag and drop some cars or a specific to a bucket of damaged cars so that i can easily manage cars that are up for repair. 
+> As an admin I would like to drag and drop some or a specific to a bucket of damaged cars so that i can easily manage cars that are up for repair. 
+---
+
+## US 37: Make available repaired cars
+
+> As an admin I would like to drag and drop some or a specific repaired car to a bucket of available cars so that users can book it again. 
+---
+
+## US 38: Reset password 
+
+> As a user I would like to reset my password so that i can change my password if forgotten. 
 ---
