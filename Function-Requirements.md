@@ -1,7 +1,8 @@
 
+## US 1: Account creation
 
 <details>
-  <summary>US 1: Account creation</summary>
+  <summary>Details</summary>
   
   ### Description 
 
@@ -260,3 +261,71 @@ None active users should not able to log in to thier account
 ---
 
 </details>
+
+---
+
+## US 2: Authentication
+
+> As a user I would like to log in to access my account.
+
+---
+
+## US 3: Edit profile
+
+> As a user I would like to have access to my personal data so that I can view and modify them if necessary.
+
+---
+
+## US 4: Homepage
+
+> As a visitor I would like to have a homepage to have more information about provided services.
+
+---
+
+## US 5: Navigation
+
+> As a user I would like to be able to navigate between the different features/pages of the site so that I can easily consult them.
+
+---
+
+## US 6: Cars preview
+
+> As a user I would like to see all cars up for rent so that I can choose which one to book.
+
+---
+
+## US 7: Car details
+
+> As a user I would like to see all information about one specific car so that I can see if it meets my requirements or not.
+
+---
+
+## US 8: Contact page 
+
+> As a visitor I would like to see all information about how get in contact with the company so that I can contact if necessay.
+
+---
+
+## US 9: About page 
+
+> As a visitor I would like to see all information about the company background, main services, policies so that I can trust everything is legit.
+
+---
+
+## US 10: FAQ page 
+
+> As a visitor I would like to see an FAQ page so that I can learn more about the company and how it operates. 
+
+---
+
+## US 11: Filtered car search 
+
+> As a visitor I would like to search a car based on different filters so that I can only see cars that meet my requirements. 
+
+---
+
+## US 12: Filtered car search 
+
+> As a visitor I would like to search a car based on different filters so that I can only see cars that meet my requirements. 
+
+---
