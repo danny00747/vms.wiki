@@ -28,3 +28,8 @@
 
 > The application’s should automatically delete unverified users within 3 days.
 ---
+
+## Req 6: The website’s load time should not be more than 10 seconds
+
+> The application’s should not take longer to load to keep the user experience excellent.
+---
