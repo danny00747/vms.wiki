@@ -364,7 +364,52 @@ None active users should not able to log in to thier account
 > As a visitor I would like to see all rental terms so that I'm aware of what i'm getting into before booking a car.
 ---
 
-## US 19: Rent Terms 
+## US 19: Booking calendar 
 
-> As a visitor I would like to see all rental terms so that I'm aware of what i'm getting into before booking a car.
+> As an admin I would like see to a calendar containing all reservations in the database so that I can easily manage them.
+---
+
+## US 20: View a reservation details through calendar
+
+> As an admin I would like see to click on a certain reservation found in a calendar so that I can learn more about it therefore manage it.
+---
+
+## US 21: Colour coded calendar reservations
+
+> As an admin I would like see to different colors on reservations found in a calendar based on thier current state so that I can easily pick out which are cancelled for instance.
+---
+
+## US 22: List all users
+
+> As an admin I would like see to a list of all users found in the databse so that i can easily manage them.
+---
+
+## US 23: Edit any user
+
+> As an admin I would like have access to edit any user information so that i have full control of what's displayed on the website.
+---
+
+## US 24: Cancel any user reservation 
+
+> As an admin I would like have access to cancel any user's reservation in case they are unable or forgot to so that i have full control of all rented cars.
+---
+
+## US 25: View any user reservation 
+
+> As an admin I would like have access to view any user's reservation so that i can make sure everything is order and to keep track of everyone's reservation. 
+---
+
+## US 26: Filtered user search based on thier reservation state
+
+> As an admin I would like have access to search all users that cancelled thier reservation so that i can make sure that every single one of them is order. 
+---
+
+## US 27: Filtered user search based on thier username
+
+> As an admin I would like have access to search a users by thier username so that i can look easily find them in case there is a problem.  
+---
+
+## US 28: Filtered user search based on thier active status
+
+> As an admin I would like have access to search a users by thier username so that i can look easily find them in case there is a problem.  
 ---
