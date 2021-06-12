@@ -145,16 +145,16 @@ The form must consist of the following:
     ```json
     {
         "username": "john123",
-        "email":"john123@gmail.com",
+        "userEmail":"john123@gmail.com",
         "password":"dsbQwxAez&é§/ms",
         "phoneNumber": "+32481713520",
         "addressDTO": {
-            "road": "rue de la fosse",
+            "road": "rue de la place",
             "postBox": 3,
-            "houseNumber": 17,
+            "houseNumber": 12,
             "townDTO": {
-                 "postcode": "21",
-                 "name": "Mont saint guibert"
+                 "postcode": "1300",
+                 "name": "Wavre"
             }
         }
     }
@@ -170,8 +170,25 @@ The form must consist of the following:
         </h3>
 
     
+    *   If the user already exists, the server sends an HTTP 409 code with the following response body :
+
+        <h3 align="left">
+          <a>
+            <img src="https://user-images.githubusercontent.com/35780000/121760813-f8512880-cb2c-11eb-9266-5ab9190aff54.png" width="670" height="400" 
+             alt="">
+          </a>
+        </h3>
 
 
+    *   If one or more required fields sent are invalid/missing, the server 
+        sends an HTTP 404 code with a list all error(s) in the response body :
+
+        <h3 align="left">
+          <a>
+            <img src="https://user-images.githubusercontent.com/35780000/121761237-ea9ca280-cb2e-11eb-85a5-35cc85e6333a.gif" width="750" height="480" 
+             alt="">
+          </a>
+        </h3>
 
 
 
