@@ -302,7 +302,7 @@ None active users should not able to log in to thier account
 
 ## US 8: Contact page 
 
-> As a visitor I would like to see all information about how get in contact with the company so that I can contact if necessay.
+> As a visitor I would like to see all information about how get in contact with the company so that I can contact if necessary.
 
 ---
 
@@ -324,8 +324,47 @@ None active users should not able to log in to thier account
 
 ---
 
-## US 12: Filtered car search 
+## US 12: Car search based on pickup date & return date
 
-> As a visitor I would like to search a car based on different filters so that I can only see cars that meet my requirements. 
+> As a visitor I would like to search a car based on these filters so that I can only see all available cars between those dates. 
 
+---
+
+## US 13: Car search based on it's brand
+
+> As a visitor I would like to search a car based it's brand so that I can only see all available cars of the chosen brand. 
+
+---
+
+## US 14: Car search based on it's pricing class (premium - standard - basic)
+
+> As a visitor I would like to search a car based it's pricing class so that I can only see cars that i can afford. 
+
+---
+
+## US 15: Car search based on it's cost per day
+
+> As a visitor I would like to search a car based it's cost per day class so that I can only see cars that i can afford. 
+
+---
+
+## US 16: Reservation summary 
+
+> As a user I would like a reservation summary upon a successful reservation so that I can see all i need to know about this reservation. 
+
+---
+
+## US 17: Reservation cancellation
+
+> As a user I would like a cancel a reservation if necessary so that it can be booked by others. 
+---
+
+## US 18: Rent Terms 
+
+> As a visitor I would like to see all rental terms so that I'm aware of what i'm getting into before booking a car.
+---
+
+## US 19: Rent Terms 
+
+> As a visitor I would like to see all rental terms so that I'm aware of what i'm getting into before booking a car.
 ---
