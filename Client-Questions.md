@@ -29,3 +29,9 @@
 - The 4 main sections on the home page, should each have next to go link for details ?
 
 - Can other clients comment on others reviews ? 
+
+- How long are deleted clients stored in the database ?
+
+- How long are unverified accounts stored in the database ?
+
+- Reset password feature should contain a numeric code or a secret key ?
