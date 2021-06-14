@@ -10,10 +10,22 @@
 
 - (Who is going	to use it?)
 
-- Can you show us the environment where this software will be implemented?
+- Can you show me the environment where this software will be implemented?
 
 - Will there be any issues or constraints that may affect the planning and construction?
 
-- Are there any other people you suggest we	ask these questions to?
+- for the review feature, should client be able to add pictures ? and how can a review be ?
 
 - Is there anything else you want to add?
+
+- What information should be displayed in the agenda feature ?
+
+- Should cancelled reservations be 100% deleted ?
+
+- How many days should clients be able to cancel thier booking without being charged ?
+
+- Should addresses be mandatory for all clients ?  
+
+- The 4 main sections on the home page, should each have next to go link for details ?
+
+- Can other clients comment on others reviews ? 
