@@ -29,33 +29,28 @@ application from the costumer’s perspective.
     
        it('it should login a user', async () => {
 
-            expect(await page.$eval('#formTitle', e => e.innerText))
-                .to.eql("Log in to your account");
+      expect(await page.$eval('#formTitle', e => e.innerText)).to.eql('LogIn:');
 
-            expect(await page.$eval('#submitBtn', btn => btn.disabled)).eql(true);
+      expect(await page.$eval('#submitBtn', btn => btn.disabled)).eql(true);
 
-            const pseudo = await page.$('#pseudo'); //
-            const password = await page.$('#password');
-            const submit = await page.$('#submitBtn');
+      const pseudo = await page.$('#pseudo');
+      const password = await page.$('#password');
+      const submit = await page.$('#submitBtn');
 
-            await pseudo.click({ clickCount: 3 });
-            await pseudo.type('dan500@gmail.com');
+      await pseudo.click({ clickCount: 3 });
+      await pseudo.type('toto');
 
-            await password.click({ clickCount: 3});
-            await password.type('az#azx=3*ùâzH2é01');
+      await password.click({ clickCount: 3 });
+      await password.type('toto');
 
-            expect(await page.$eval('#submitBtn', btn => btn.disabled)).eql(false);
+      expect(await page.$eval('#submitBtn', btn => btn.disabled)).eql(false);
 
-            await submit.click();
-            await page.waitForNavigation();
+      await submit.click();
+      await page.waitForNavigation();
 
-            expect(page.url()).eql('http://localhost:4200/dashboard');
+      expect(page.url()).eql('http://localhost:4200/gallery');
 
-            const logoutBtn = await page.$('#logoutBtn');
-            await logoutBtn.click();
-            await page.waitForNavigation();
-
-            expect(page.url()).eql('http://localhost:4200/login');
+      await page.waitFor(1000);
 
         });
  }); 
