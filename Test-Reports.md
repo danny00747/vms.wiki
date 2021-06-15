@@ -2,9 +2,7 @@
 
 ## End to End Tests
 
-E2E tests report available [here](https://e2e-report.netlify.app/ "e2e tests")
-
-E2E tests live demo [here](https://www.youtube.com/watch?v=mJZop5IRazU&feature=youtu.be "live demo")
+E2E tests live demo [here](https://www.youtube.com/watch?v=opduaBAI2rQ "live demo")
 
 ### Prerequisites & Tools
 
